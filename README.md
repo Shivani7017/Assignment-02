@@ -1,2 +1,7 @@
-# Assignment-02
-A collection of beginner-friendly Python programs demonstrating basic control structures.  Tasks Included: 1. Even or Odd Checker – Uses if-else to determine if a number is even or odd. 2. Sum of Numbers (1 to 50) – Uses a for loop to calculate and display the total sum.
+Python Tasks
+
+## Task 1: Even or Odd
+This script checks if a given number is even or odd using an if-else statement.
+
+## Task 2: Sum of 1 to 50
+This script calculates the sum of integers from 1 to 50 using a for loop.
